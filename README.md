@@ -18,7 +18,7 @@ The following details are configured:
 - GitHub: https://github.com/sheikhfaijan390-art
 - Email: sheikhfaijan390@gmail.com
 - Education: BE Computer Engineering, Gujarat Technological University
-- Expected graduation: 2027
+- Expected graduation: 2028
 
 ### Update LinkedIn
 In `index.html`, find the LinkedIn link in the hero social links and replace `https://www.linkedin.com/` with your actual LinkedIn profile URL. If you do not have a LinkedIn profile yet, remove that link.
